@@ -13,3 +13,8 @@ else:
 
 print("Customer Name:", name)
 print("Updated Balance:", balance)
+
+if balance - withdraw >= 2000:
+    balance = balance - withdraw
+else:
+    print("Minimum balance of Rs.2000 required")
